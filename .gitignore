@@ -1,2 +1,4 @@
 .venv/
 .venv-1/
+melb_data.csv
+train.csv
